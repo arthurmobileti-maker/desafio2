@@ -1,5 +1,6 @@
-import 'package:quiz_cultura_pop/quiz_cultura_pop.dart' as quiz_cultura_pop;
+import 'package:quiz_cultura_pop/quiz_cultura_pop.dart';
 
-void main(List<String> arguments) {
-  print('Hello world: ${quiz_cultura_pop.calculate()}!');
+void main() {
+  final nome = lerNome();
+  print('Olá, $nome!');
 }
