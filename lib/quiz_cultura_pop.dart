@@ -31,3 +31,16 @@ String lerResposta() {
 bool verificarResposta(Pergunta pergunta, String resposta) {
   return pergunta.correta == resposta;
 }
+
+String mensagemFinal(String nome, int acertos, int total) {
+  final percentual = acertos / total;
+  if (percentual == 1) {
+    return 'Perfeito, $nome! Você é uma enciclopédia da cultura pop!';
+  } else if (percentual >= 0.7) {
+    return 'Muito bem, $nome! Você manda bem em cultura pop.';
+  } else if (percentual >= 0.4) {
+    return 'Nada mal, $nome! Mas ainda dá pra melhorar.';
+  } else {
+    return 'Poxa, $nome... Hora de maratonar uns filmes e séries!';
+  }
+}

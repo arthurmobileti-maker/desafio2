@@ -34,5 +34,6 @@ void main() {
 
   print('\n==============================================');
   print('$nome, você acertou $acertos de ${perguntas.length} perguntas.');
+  print(mensagemFinal(nome, acertos, perguntas.length));
   print('==============================================');
 }
