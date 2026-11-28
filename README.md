@@ -7,7 +7,7 @@ Jogo de perguntas e respostas sobre cultura pop que roda no terminal, feito em D
 - Arthur Marinho dos Passos
 - Iaze Guilherme Soares Carneiro Santos
 
-**Trilha:** NOME_DA_TRILHA
+**Trilha:** Desenvolvimento Mobile
 
 ## Sobre o quiz
 
