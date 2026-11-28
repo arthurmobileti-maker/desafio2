@@ -44,3 +44,13 @@ String mensagemFinal(String nome, int acertos, int total) {
     return 'Poxa, $nome... Hora de maratonar uns filmes e séries!';
   }
 }
+
+bool querJogarNovamente() {
+  while (true) {
+    stdout.write('Deseja jogar novamente? (S/N): ');
+    final opcao = stdin.readLineSync()?.trim().toUpperCase() ?? '';
+    if (opcao == 'S') return true;
+    if (opcao == 'N') return false;
+    print('Opção inválida! Digite S ou N.');
+  }
+}
