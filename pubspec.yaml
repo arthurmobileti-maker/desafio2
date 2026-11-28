@@ -1,5 +1,5 @@
 name: quiz_cultura_pop
-description: A sample command-line application.
+description: Quiz de cultura pop no terminal feito em Dart.
 version: 1.0.0
 # repository: https://github.com/my_org/my_repo
 
