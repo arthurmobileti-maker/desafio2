@@ -1,5 +1,7 @@
 import 'dart:io';
 
+import 'perguntas.dart';
+
 const alternativasValidas = ['A', 'B', 'C', 'D'];
 
 String lerNome() {
@@ -24,4 +26,8 @@ String lerResposta() {
     if (resposta != null) return resposta;
     print('Resposta inválida! Digite A, B, C ou D.');
   }
+}
+
+bool verificarResposta(Pergunta pergunta, String resposta) {
+  return pergunta.correta == resposta;
 }
